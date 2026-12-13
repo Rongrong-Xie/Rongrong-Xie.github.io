@@ -2,20 +2,23 @@ main:
   - title: "About Me"
     url: "#about-me"
 
-  - title: "Education"
-    url: "#education"
-
   - title: "Research"
     url: "#research"
+
+  - title: "Projects"
+    url: "#projects"
+
+  - title: "Work & Teaching"
+    url: "#work-internship"
 
   - title: "Publications"
     url: "#-publications"
 
+  - title: "Education"
+    url: "#education"
+
   - title: "Service"
     url: "#academic-service"
-
-  - title: "Work Internship"
-    url: "#work-internship"
 
   - title: "Extracurricular"
     url: "#extracurricular"

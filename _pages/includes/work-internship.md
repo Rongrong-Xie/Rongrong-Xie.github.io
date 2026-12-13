@@ -1,27 +1,29 @@
-# 💻Work & Internship
+# Work & Teaching
 
-## ◽️Curriculum Design & Instructional Delivery
-- **Online Volunteer English Teacher**, Yanxi Academy (07/2021-Present)
-  - Accumulated over 80 hours of volunteer service as an English teacher for primary and middle school students in rural areas.
-  - Developed teaching ability for Phonics and enhanced knowledge about the importance of improving education disparity by means of leveraging online platforms to provide quality education and support to underprivileged students.
+## Educational Robotics R&D Researcher, Zhuhai Joint Innovation Research Institute
 
-## ◽️Foundational Education Support
-- **English Teacher/Research Secretary, Hehuachi Elementary School** Huangshan, China (07/2024-10/2024)
-  - Taught a comprehensive English course for 4th-grade elementary students.
-  - Delivered a speech at the Huangshan Elementary English Teaching & Research Conference, sharing best practices and insights on effective English instruction.
-- **Intern, English Teacher, Huangshan Tian Jiabing High School**    Huangshan, China   07/2023-08/2023
-  - Assisted the English teacher for senior students in this school to facilitate classroom activities, support students with test preparation and English learning questions.
-  - Independently gave English lessons to the senior students for 10 times and participated in the organization of the meeting on academic growth planning for the seniors in high school.
-  - Engaged in a provincial project focusing on cultural perception of English textbooks for high schools and contributed to questionnaire design, collection and the final academic writing.
+*September 2026–present · Zhuhai, China*
 
-## ◽️International Education Collaboration
-- **Mandarin Teacher**, Kingsford Community School, London, UK (09/2023-11/2023)
-  - Selected to be a member in the teaching team from BNU and all the expenses in the UK are fully sponsored by the school.
-  - Assisted in teaching and facilitating Mandarin Excellence Program classes for 9th-11th-grade students, for instance, class observation and feedback provision, classroom management, homework grading and student support.
-  - Took part in one-week internship in Dersingham primary school as the teaching assistant for all subjects.
-  - Delivered seminars on Chinese culture for A-level students, fostering a cross-cultural exchange of ideas and perspectives.
+I gather requirements from users, develop educational robots and contribute to an AI teaching platform. My work includes improving how robots respond to students' questions so that they can support teachers and help students practise managing their own learning when they use AI.
 
-## ◽️UNESCO World Heritage Management Support 
-- **Intern, Huangshan World Heritage Site Management Office**   Huangshan, China       03/2022-05/2022
-  - Assisted in translation and coordination of international conferences.
-  - Gained valuable insights into the management of UNESCO World Heritage Sites and their role in sustainable development.
+## AI Education Product and Instructional Development Specialist, Yashi Education
+
+*December 2025–July 2026 · Hangzhou, China*
+
+I wrote curricula and scripts for an online English course and helped take it from planning to launch. I coordinated filming and content review, worked with the talent team, and contributed to the design and evaluation of the course's [AI tutor](#daniel-wu-teaches-english-and-ai-tutor).
+
+## External Mentor, ETU Education
+
+*November 2025–present · Part-time, project-based*
+
+I work with teachers on designing, running and assessing project-based learning. I also help them develop AI literacy and use generative AI for lesson planning and resource development.
+
+## Earlier teaching and education work
+
+- **Hehuachi Elementary School, Huangshan.** Taught Grade 4 English and shared classroom practice at the Huangshan Elementary English Teaching and Research Conference.
+- **Yanxi Academy.** Delivered more than 80 hours of online volunteer English teaching, including phonics, to rural primary and secondary learners from 2021 to 2024.
+- **Partners for Learning Programme, Beijing Normal University.** Tutored undergraduates in academic writing and research paper preparation.
+- **Kingsford Community School, London.** Supported Years 9–11 Mandarin classes and led Chinese culture sessions for A-level students.
+- **Huangshan Tian Jiabing High School.** Taught ten English lessons and supported senior secondary students with exam preparation.
+- **International Centre on Space Technologies for Natural and Cultural Heritage (HIST).** As an intern at the centre, which operates under the auspices of UNESCO, helped coordinate events and prepare bilingual materials.
+- **Huangshan World Heritage Site Management Office.** Supported translation and coordination for international conferences during a 2022 internship.

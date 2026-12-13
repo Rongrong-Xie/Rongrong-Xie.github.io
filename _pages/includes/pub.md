@@ -17,12 +17,8 @@ Qiong L, **Rongrong X**, Minhui L
 
 **Enhancing EFL Conversations: A Comparative Study of AI and the Human Teacher.** | 2025 Paper presented at The 2025 Students’Ongoing Research in Educational Studies, University of Oxford<br/>
 **Rongrong X**
-- Utilized a mixed-method design to analyze and compare participants' EFL conversation experiences with AI and the human teacher.
-- Employed MANOVA to assess linguistic differences in the speaking conversations of AI and human teachers. 
-- Examined language features such as lexical richness, social words, affective words,positive emotion words, negative emotion words, and words of assent.
-- Used R for data processing and visualization.
-- Conducted thematic analysis of interview transcripts and stimulated recall sessions. 
-- Explored participants' perceptions of AI versus human instructors, focusing on language characteristic and interaction dynamics.
+- Presented the quantitative part of my MSc research on EFL conversations with AI and a human teacher.
+- Compared linguistic features using LIWC-22 and R and discussed differences in how the conversations unfolded.
 
 </div>
 </div>

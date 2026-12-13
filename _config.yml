@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Rongrong-Xie"
-description              : "MSc Student in Applied Linguistics and Second Language Acquisition"
+description              : "Rongrong Xie researches AI in education and builds tools for language learning and independent study."
 repository               : "Rongrong-Xie.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,8 +23,8 @@ baidu_site_verification  : #code-ZxFK3f4pfb
 author:
   name             : "Rongrong Xie"
   avatar           : "images/profile.jpeg"
-  bio              : 
-  location         : "Oxford, UK"
+  bio              : "AI education researcher and co-founder of Xiaoshutong"
+  location         :
   # employer         : ""
   pubmed           : 
   #googlescholar    : "https://scholar.google.com/citations?user=B0KJHmQAAAAJ&hl=en"
